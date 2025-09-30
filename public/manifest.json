@@ -1,0 +1,29 @@
+{
+  "name": "GBPC - Trusted, Transparent, British",
+  "short_name": "GBPC",
+  "description": "GBPC is a fully-backed digital version of the British Pound, built for institutions, fintech, and everyday users.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#202b4b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/gbpc_coin.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/images/gbpc_coin.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["finance", "business"],
+  "lang": "en-GB",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
